@@ -13,8 +13,6 @@ wordmark and matching `F²` icon.
 
 ![Fizzim 2.0 splash](https://raw.githubusercontent.com/cookacounty/fizzim/master/docs/images/fizzim-2-splash.png)
 
-![Fizzim 2.0 overview](https://raw.githubusercontent.com/cookacounty/fizzim/master/docs/images/fizzim-2-overview-fsquared.svg)
-
 ## Start Here
 
 - [Getting Started](Getting-Started)
