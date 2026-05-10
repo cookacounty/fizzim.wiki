@@ -11,7 +11,7 @@ Fizzim 1.0-compatible diagrams.
 The app uses a simplified Fizzim 2.0 splash screen with an integrated `F²`
 wordmark and matching `F²` icon.
 
-![Fizzim 2.0 splash](https://raw.githubusercontent.com/cookacounty/fizzim/master/splash.png)
+![Fizzim 2.0 splash](https://raw.githubusercontent.com/cookacounty/fizzim/master/docs/images/fizzim-2-splash.png)
 
 ![Fizzim 2.0 overview](https://raw.githubusercontent.com/cookacounty/fizzim/master/docs/images/fizzim-2-overview.svg)
 
