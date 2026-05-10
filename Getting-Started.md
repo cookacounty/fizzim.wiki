@@ -54,6 +54,18 @@ make clean    # remove Java build outputs
 make test     # run the public backend regression
 ```
 
+## Running The Backend Directly
+
+The GUI saves `.fzm` diagram files. The backend turns a diagram into HDL:
+
+```sh
+perl fizzim.pl < my_fsm.fzm > my_fsm.sv
+```
+
+Prefer standard input/output redirection when running the backend by hand. The
+legacy tutorial warns against passing the input filename as a positional
+argument because missing option values can be mistaken for the filename.
+
 ## Fonts
 
 Fizzim uses Java's logical `Monospaced` font for diagram text, the global canvas

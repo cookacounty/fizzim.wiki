@@ -95,6 +95,16 @@ This avoids encoding the pulse in `S2` using a `nextstate == S2` expression.
 Transition actions have higher priority than state-authored assignments for the
 same registered output on that transition path.
 
+## Legacy Modeling Concepts
+
+The original Fizzim tutorial covers several modeling features that still matter
+for compatibility and advanced use: `statebit`, `comb`, and `regdp` output
+types; HEROS and one-hot encoding; `implied_loopback` versus
+`default_state_is_x`; custom backend options; comments; parameters; includes;
+and warning controls.
+
+See [Legacy Fizzim Concepts](Legacy-Fizzim-Concepts) for the compact reference.
+
 ## Debug State Names
 
 Simulation debug state names are guarded from synthesis:

@@ -18,6 +18,7 @@ Current Fizzim 2.0 themes:
 - zoom, pan, selection, and route-editing improvements,
 - public backend regression against a Fizzim 1.0-compatible golden diagram,
 - Java 11-compatible jar builds.
+- wiki reference material distilled from the original tutorial PDF.
 
 For the most detailed history, see:
 

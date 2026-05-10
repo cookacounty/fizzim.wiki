@@ -14,6 +14,7 @@ Fizzim 1.0-compatible diagrams.
 
 - [Getting Started](Getting-Started)
 - [Modeling Features](Modeling-Features)
+- [Legacy Fizzim Concepts](Legacy-Fizzim-Concepts)
 - [Validation and Lint](Validation-and-Lint)
 - [Backend and Regression Testing](Backend-and-Regression-Testing)
 - [GUI Wishlist](GUI-Wishlist)

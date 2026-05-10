@@ -11,6 +11,15 @@ fizzim.pl
 It supports Fizzim 2.0 features including forks, state groups, state-group
 default entries, transition actions, and widened debug `statename` output.
 
+When invoking the backend directly, prefer shell redirection:
+
+```sh
+perl fizzim.pl < input.fzm > output.sv
+```
+
+This matches the original Fizzim documentation and avoids ambiguity between
+backend options and positional input filenames.
+
 After state-group and fork expansion, lower-priority transitions that are
 unreachable behind an unconditional transition are pruned before code
 generation. This keeps expanded diagrams compatible with legacy priority checks.
