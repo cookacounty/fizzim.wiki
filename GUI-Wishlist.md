@@ -7,12 +7,14 @@ design promises.
 
 - Add a left-side tool palette for Select, State, State Group, Fork,
   Transition, Loopback, and Text.
-- Add a property inspector panel for the selected object.
-- Convert lint into a docked issues panel at the bottom of the main window.
-- Add consistent hover and selection styling for states, state groups, forks,
-  transitions, and labels.
-- Add automatic layout helpers: align, distribute, tidy routes, reset labels,
-  and auto-space crowded fork branches.
+- Continue refining the selected-object property inspector. The first version
+  supports quick attribute edits and keeps full modal editors available.
+- Continue refining the docked lint issues panel. The first version keeps canvas
+  access live and links lint selections back to diagram highlighting.
+- Continue polishing hover and selection styling for states, state groups,
+  forks, transitions, and labels. The first version adds blue hover affordances.
+- Continue expanding automatic layout helpers. The first version adds selected
+  route cleanup plus selected align/distribute commands.
 
 ## Nice-To-Have Refinements
 

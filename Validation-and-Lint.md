@@ -14,8 +14,8 @@ structural checks with deeper RTL/FSM review.
   - multiple prioritized transitions without a default branch are warnings.
 - Checks fork structure:
   - no incoming transition is an error,
-  - fewer than two outgoing transitions is an error,
-  - multiple branches without a default branch is a warning.
+  - no outgoing transition is an error,
+  - pass-through, fan-in, fan-out, and partial-branch forks are allowed.
 - Checks transition equations for references that are not declared inputs,
   outputs, internals, or built-in FSM signals.
 - Checks reachability from `reset_state` through normal transitions, state-group
@@ -32,13 +32,9 @@ Open this diagram in the GUI:
 testcases/generic_state_machine_lint_issues.fzm
 ```
 
-It intentionally includes common lint findings:
+It is rebuilt from the lint-clean generic source diagram and then adds a few
+intentional structural lint examples:
 
-- undeclared transition-equation identifiers,
-- out-of-range priorities,
-- fork branch coverage issues,
-- duplicate source-local priorities,
-- missing registered-output reset values,
 - an unreachable state,
 - a transition into a fork with no outgoing branch,
 - a fork branch with no incoming transition.
