@@ -42,6 +42,29 @@ Fork priority rules:
 - If the incoming transition has a priority, generated branches keep that
   priority with a tiny stable ordering offset.
 
+## Transition Priorities
+
+Every transition has a `priority` attribute. The HDL backend uses that
+attribute to sort transitions from the same source before emitting the
+`if`/`else` decision tree. Lower numeric values are tested first.
+
+Fizzim 2.0 keeps priority mostly out of the way:
+
+- The default priority is `1000`.
+- A transition with only the default/implied priority does not show a priority
+  label on the canvas.
+- The priority row appears immediately after `equation` in the transition
+  property editor and property inspector.
+- When a transition source has multiple outgoing transitions, Fizzim can fill
+  inherited/default priorities automatically so the ordering is explicit.
+- If you manually edit a transition priority, that value becomes local to that
+  transition and the automatic priority pass preserves it.
+- Manual priorities are still checked by lint. Use unique integer priorities
+  from `0` through `10000` for transitions that leave the same source.
+
+This behavior is GUI-side metadata management. The Perl backend still consumes
+the same saved `priority` attribute it always used for RTL ordering.
+
 ## State Groups
 
 State groups let several real states share transition or output behavior. A

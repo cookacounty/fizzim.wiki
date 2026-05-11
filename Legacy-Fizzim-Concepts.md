@@ -94,9 +94,11 @@ Transition priority is an ordered `if`/`else` decision. Lower numeric priorities
 are tested first. An equation of `1` is treated as the unconditional fallback
 and is normally lowest priority.
 
-Fizzim 2.0 automates priority assignment and only shows priority labels by
-default when a state or fork has multiple outgoing choices where the ordering
-matters.
+Fizzim 2.0 automates inherited/default priority assignment but preserves
+priorities you edit manually. The default/implied priority is `1000`; those
+labels are hidden on the canvas. Manually edited priorities are local to that
+transition and remain visible when their `Visibility` setting makes them
+non-default.
 
 For forks and state groups, the generated code is normalized into ordinary
 state-to-state transitions before backend code generation:
